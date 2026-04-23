@@ -1,0 +1,23 @@
+[project]
+name = "searchmcp"
+version = "0.1.0"
+description = "指定したフォルダ内を検索・参照できる MCP サーバ"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]",
+    "python-docx",
+    "openpyxl",
+    "xlrd",
+    "python-pptx",
+    "pdfminer.six",
+    "chardet",
+    "pyyaml",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tools"]
